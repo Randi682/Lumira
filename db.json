@@ -6,4 +6,11 @@
         "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9mprGpSG0O7n20lfU1g4fcTTK5GJ_mF0Kdz8QwihdpLFYYpoy7xH0FK0&s=10",
         "balance": 200
     }
+    {
+        "id": 5,
+        "name": "Alexander",
+        "surname": "the great",
+        "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9mprGpSG0O7n20lfU1g4fcTTK5GJ_mF0Kdz8QwihdpLFYYpoy7xH0FK0&s=10",
+        "balance": 200
+    }
 ]
